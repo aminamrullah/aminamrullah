@@ -57,9 +57,9 @@ As a generalist, I adapt quickly to any technology stack, but here are the ones 
 
 I’m always open to discussing technical architecture, consulting on scale challenges, or collaborating on innovative projects. 
 
-* 💼 **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-* 📧 **Email:** [YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)
-* 🌐 **Personal Website:** [YOUR_PORTFOLIO_URL](https://YOUR_PORTFOLIO_URL)
+* 💼 **LinkedIn:** [linkedin.com/in/aminamrullah]([https://linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://www.linkedin.com/in/moh-amin-amrullah-377b9916a/))
+* 📧 **Email:** [aminamrullah1011@gmail.com](mailto:aminamrullah1011@gmail.com)
+* 🌐 **Personal Website:** [amrullah.my.id](amrullah.my.id)
 
 <p align="center">
   <i>"Talk is cheap. Show me the code." — Linus Torvalds</i>
